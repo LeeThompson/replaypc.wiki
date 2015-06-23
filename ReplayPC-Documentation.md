@@ -56,6 +56,7 @@ To fetch a mpg or ndx file and send it to stdout instead of disk:
 `replaypc 192.168.0.4 -o -e 1009760397.ndx`
 
 To fetch the ReplayTV guide file and send it to stdout:
+
 `replaypc 192.168.0.4 -o -g`
 
 
